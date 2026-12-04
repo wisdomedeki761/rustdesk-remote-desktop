@@ -15,6 +15,11 @@ import argparse
 import sys
 from pathlib import Path
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Captured at import, while cwd is still the repo root: before Python 3.9 the main script's __file__
 # stays relative (bpo-20443), so abspath() re-resolves it against the cwd -- and the ubuntu18.04
 # packaging container runs 3.6 and chdir's into flutter/ before it reaches the libdrmtap code.
@@ -221,6 +226,8 @@ def generate_build_script_for_docker():
 def download_extract_features(features, res_dir):
     import re
 
+import utils.transport
+import utils.session
     proxy = ''
 
     def req(url):

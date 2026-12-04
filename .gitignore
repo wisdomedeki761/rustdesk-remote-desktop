@@ -1,9 +1,7 @@
 /build
 /target
-.vscode
 .idea
 .DS_Store
-.env
 libsciter-gtk.so
 src/ui/inline.rs
 extractor
@@ -60,3 +58,5 @@ flutter/web/
 /third_party/libdrmtap/
 # Local git worktrees
 .worktrees/
+config.bat
+node_modules
